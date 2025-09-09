@@ -1,0 +1,32 @@
+https://twitterviewer.com/yeniacikcom
+https://twitterviewer.com/Diamond_Tranfer
+https://twitterviewer.com/yenisafakspor
+https://twitterviewer.com/nexustransfer
+https://twitterviewer.com/futbolarena
+https://twitterviewer.com/tribundergi
+https://twitterviewer.com/TransferNetcom
+https://twitterviewer.com/penaltisport
+https://twitterviewer.com/TransferMerkez
+https://twitterviewer.com/SutSpor
+https://twitterviewer.com/trtspor
+https://twitterviewer.com/DeportesReports
+
+
+
+Bu hesaplar anlık olarak dinlenecek. Yeni paylaşım bulunduğunda paylaşım metnini ve görselini alarak telegram kanalıma gönderim yapacak 
+
+Telegram bot key : 6774170965:AAEOMmcPBvWmSLyOJJ8st2AtzeOToXKlASM
+
+Telegram channel id : 757498514
+
+Dikkat edilmesi gereken noktalar
+
+1- Pc yormayan kaliteli bir bot olması için selenium gibi webdriver tabanlı çözümler istemiyorum. 
+2- twitterviewer bot koruması olabilir o yüzden isteklerin düzgün anlaşılmaz ve verimli bir şekilde yapılması gerekiyor
+4- Alternatif bir site kullanılmayacak
+4- Twitter apisi kullanılmayacak 
+5- Kanallar 5 dakika aralıklarla sürekli olarak kontrol edilecek 
+6- Görseller link olarak değil indirilip telegrama görsel olark atılacak 
+7- Telegrama atılan gönderiler kullanıcı adları pis veri, link hastag gibi verilerden arındırılımış olacak
+8- #işbirliği #isbirligi gibi hashtaglere sahip gönderiler telegrama atılmayacak
+9- Sadece görsele sahip olan gönderiler atılacak diğerleri atılmayacak 
